@@ -1,0 +1,7 @@
+node_modules
+.expo
+.env
+.vscodenode_modules/
+__pycache__/
+movi/
+MovieDbAPI/
